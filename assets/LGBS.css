@@ -1,0 +1,349 @@
+#LGBS-container {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden; /* allow sticky to work */
+}
+.LGBS-left,
+.LGBS-right {
+    position: sticky;
+    top: 0;
+}
+#drop-zone {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
+}
+
+
+.LGBS-left, #LGBS-edit-panel {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    width: 45%;
+    background: #fdfdfd;
+    transition: all .3s ease-in-out;
+}
+.LGBS-right{
+    height: 100%;
+    border: 2px dashed #ccc;
+    padding: 20px;
+    width: 45%;
+   min-height: 300px;
+    background: #fdfdfd;
+    transition: all .3s ease-in-out;
+}
+.LGBS-widget {
+    background: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: grab;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-weight: bold;
+}
+
+.LGBS-right.drag-over, .drag-over-grid {
+    border-color: #66afe9 !important;
+    background: #eefaff;
+}
+
+.LGBS-heading, .LGBS-text {
+    display: inline-block;
+    margin: 5px 0;
+    padding: 8px;
+    background: #fff;
+}
+
+.LGBS-edit-btn {
+   
+    padding: 3px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    background: #0073aa;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
+.LGBS-edit-btn:hover {
+    background: #005a87;
+}
+.LGBS-left {
+width: 15%;
+    position: sticky;
+    top: 0px;
+}
+div#drop-zone {
+    width: 60%;
+    display: flex
+;
+    flex-direction: column;
+    gap: 15px;
+ 
+    height: 100%;
+}
+.all_buttons {
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+}
+.LGBS-remove-btn, button.LGBS-add-row, button.LGBS-Remove-row {
+    margin-left: 5px;
+    padding: 3px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    background: #d63638;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
+button.LGBS-add-row{
+    background: green !important;
+}
+.LGBS-remove-btn:hover {
+    background: #a12223;
+}
+#LGBS-edit-panel{
+   width: 27%;
+       transform: translateX(526px);
+    transition: all .5s ease-in-out;
+}
+.show_edit {
+     transform: translateX(0px) !important;
+        transition: all .5s ease-in-out;
+}
+input#LGBS-font-size, input#LGBS-grid-cols {
+    display: block;
+    width: 100%;
+    border-radius: 13px;
+    border: 1px solid black;
+    padding: 2px 12px;
+}
+button#LGBS-apply-changes, #remove-edit_class, button#LGBS-apply-changes2 {
+    padding: 5px 42px;
+    border-radius: 13px;
+    border: 1px solid #0000002e;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+div#LGBS-edit-panel {
+    display: flex
+;
+    flex-direction: column;
+    gap: 10px;
+}
+button#remove-edit_class {
+    margin-top: auto;
+}
+.LGBS-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+
+.LGBS-grid-row {
+    display: flex;
+    gap: 5px;
+}
+
+.LGBS-grid-cell {
+    flex: 1;
+       border: 1px dashed #ccc;
+    padding: 8px;
+    min-width: 50px;
+    text-align: center;
+}
+.LGBS-widget-wrapper {
+    display: flex
+;
+    flex-direction: column;
+
+    position: relative;
+}
+button.LGBS-edit-btn, button.LGBS-remove-btn, button.LGBS-add-row, button.LGBS-Remove-row {
+    width: fit-content;
+    display: inline;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+.all_buttons {
+    margin-top: auto;
+    padding-top: 16px;
+    display: none;
+
+}
+img.LGBS-move-up {
+    margin-left: 7px;
+}
+.LGBS-post-template
+ {
+    border: 1px solid #00000047;
+    padding: 36px 15px;
+}
+
+.LGBS-edit-icon {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: #000;
+  color: #fff;
+  padding: 3px 5px;
+  border-radius: 3px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 12px;
+}
+
+.LGBS-widget-wrapper:hover .LGBS-edit-icon {
+  opacity: 1;
+}
+
+.LGBS-edit-toolbar {
+  margin-top: 5px;
+  background: #f1f1f1;
+  padding: 5px;
+  border-radius: 5px;
+}
+.LGBS-post-template .LGBS-widget-wrapper
+ {
+    padding: unset;
+}
+#save_LGBS_data {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+  position: relative;
+  width: fit-content;
+  overflow: hidden;
+}
+
+/* Hover effect */
+#save_LGBS_data:hover {
+  background: linear-gradient(135deg, #43A047, #1B5E20);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(27, 94, 32, 0.5);
+}
+
+/* Click effect */
+#save_LGBS_data:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtle shine effect */
+#save_LGBS_data::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-25deg);
+  transition: left 0.7s;
+}
+
+#save_LGBS_data:hover::before {
+  left: 130%;
+}
+.LGBS_main .wrap {
+    display: flex
+;
+    flex-direction: column;
+    gap: 20px;
+}
+img.LGBS-move-down {
+    transform: rotate(180deg);
+}
+.lgbs-front-end .LGBS-edit-icon {
+    display: none;
+}
+.lgbs-front-end .LGBS-heading, .lgbs-front-end .LGBS-text{
+    background-color: unset;
+}
+.container {
+    max-width: 1400px;
+    width: 100%;
+    padding: 0px 10px;
+    margin: auto;
+}
+.lgbs-front-end .LGBS-grid-cell{
+border: unset;;
+}
+
+/* Wrapper */
+.LGBS-text-style-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Each control row */
+.lgbs-control {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Labels */
+.lgbs-control label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs */
+.lgbs-control input[type="number"],
+.lgbs-control select {
+  padding: 6px 8px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  /* max-width: 200px; */
+}
+
+/* Color pickers */
+.lgbs-control input[type="color"] {
+  width: 50px;
+  height: 30px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Grid layout for margin & padding */
+/* .lgbs-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+} */
+.lgbs-grid-4 label {
+  grid-column: span 4;
+  margin-bottom: 4px;
+}
+.lgbs-grid-4 input {
+  max-width: 100%;
+}
+#LGBS-edit-panel #LGBS-postmeta-selecttextarea option{
+  display: block;
+  width: 50px;        /* set width for trimming */
+  white-space: nowrap; /* keep text on one line */
+  overflow: hidden;    /* hide overflow */
+  text-overflow: ellipsis;
+}
